@@ -1,0 +1,4 @@
+crazygames
+tanuki-sunset
+https://files.crazygames.com/tanuki-sunset/1/WebGL.json
+https://files.crazygames.com/tanuki-sunset/1/WebGL.json/
